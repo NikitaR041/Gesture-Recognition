@@ -42,8 +42,11 @@ Pipeline:
 Для стабильности результата применяется буферное сглаживание по последним семи кадрам. Распознанная буква выводится поверх изображения с веб-камеры.
 
 Результаты обучения модели приведены ниже:
-![Матрица ошибок](../imagework/confusion_matrix.png)
+![Матрица ошибок](imagework/confusion_matrix.png)
 
-![Частота использование 21 точек на ладони](../imagework/feature_importance.png)
+![Частота использование 21 точек на ладони](imagework/feature_importance.png)
 
-![F1-score для каждого дактиля](../imagework/per_class_f1.png)
+![F1-score для каждого дактиля](imagework/per_class_f1.png)
+
+Пример работы ниже:
+![Распознавание дактилемы Н](imagework/rus_dactylema_H.png)
